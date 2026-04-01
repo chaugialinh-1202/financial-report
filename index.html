@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>[Bài tập] Bảng báo cáo tài chính chuẩn trợ năng</title>
+    <style>
+    body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px;
+            background-color: #f9f9f9;
+        }
+
+        .table-title {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        /* Định dạng bảng chính */
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 800px;
+            background-color: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Định dạng đường viền và ô */
+        th, td {
+            border: 1px solid #444; /* Đường viền đen mảnh */
+            padding: 12px 15px;
+            text-align: center;
+            font-size: 16px;
+        }
+
+        /* Header (Hàng tiêu đề trên cùng) */
+        thead tr {
+            background-color: #f2f5f8; /* Màu xám nhạt như hình */
+        }
+
+        th {
+            font-weight: bold;
+        }
+
+        /* Cột đầu tiên (Chỉ tiêu) được in đậm */
+        td:first-child {
+            font-weight: bold;
+            text-align: center;
+            width: 250px;
+        }
+
+        /* Hiệu ứng khi di chuột qua hàng (tùy chọn thêm để đẹp hơn) */
+        tr:hover {
+            background-color: #fcfcfc;
+        }
+    </style>
+</head>
+  <body>
+    <h1>Báo Cáo Tài Chính Năm</h1><br>
+    <label for="">Báo cáo doanh thu và lợi nhuận các quý trong năm</label>
+    <table>
+        <thead>
+            <tr>
+                <th>Chỉ tiêu</th>
+                <th>Quý 1</th>
+                <th>Quý 2</th>
+                <th>Quý 3</th>
+                <th>Quý 4</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Doanh thu (Tỷ VNĐ)</td>
+                <td>500</td>
+                <td>650</td>
+                <td>700</td>
+                <td>850</td>
+            </tr>
+            <tr>
+                <td>Lợi nhuận (Tỷ VNĐ)</td>
+                <td>120</td>
+                <td>180</td>
+                <td>210</td>
+                <td>250</td>
+            </tr>
+        </tbody>
+    </table>
+  </body>
+</html>
